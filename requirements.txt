@@ -1,0 +1,7 @@
+# 运行时依赖（server_lite.py 启动时零依赖，仅工具被调用时加载）
+pandas>=2.0
+openpyxl>=3.1
+tabulate>=0.9
+
+# 说明：旧版 server.py（官方 MCP SDK 2.x 实现，已弃用仅作参考）额外需要 mcp>=2,<3，
+# 日常使用 server_lite.py 无需安装。

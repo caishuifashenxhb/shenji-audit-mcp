@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "shenji-xiaobing": {
+      "command": "/path/to/envs/shenji-audit-mcp/Scripts/python.exe",
+      "args": [
+        "/path/to/shenji-audit-mcp/server_lite.py"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}
